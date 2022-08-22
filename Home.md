@@ -9,7 +9,7 @@ Here you will find documentation on FDPclient
 * All credits are 100% to them
 * Furthermore FDP is also open source.
 
-## Installing FDP
+* ## Installing FDP
 - **Step 1:** Install Java [here](https://www.java.com/en/download/) (Skip if you have Java)
 - **Step 2:** Install Forge 1.8.9 [here](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.8.9.html) (Skip if you have Forge)
 - **Step 3:** Start Forge and then close it
